@@ -1,6 +1,6 @@
 # Ginto Chess
 
-This project is created by Oliver Bob R. Lagumen for [Ginto AI](https://ginto.ai) to encourage others the value of AI.
+This project is created by Oliver Bob R. Lagumen for [Ginto AI](https://ginto.ai) to encourage userbase, contributors and everyone the value and contribution of AI. Coming soon Agentic AI feature will allow you to talk to your board! I'll do this tomorrow. :D
 
 ## Created for chess enthusiasts
 
