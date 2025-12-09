@@ -4,6 +4,12 @@ This project is created by Oliver Bob R. Lagumen for [Ginto AI](https://ginto.ai
 
 ## Created for chess enthusiasts
 
+```
+Git clone git@github.com:oliverbob/chess.git
+cd ./chess
+npm install
+```
+
 In the project directory, you can run:
 
 ### `npm start`
